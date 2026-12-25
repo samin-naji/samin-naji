@@ -1,0 +1,46 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies
+node_modules/
+
+# Python cache and virtual environments
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Compressed archives
+*.zip
+*.rar
+
+# Jekyll
+.jekyll-cache/
+.jekyll-metadata
+.jekyll-sass-cache/
+_site/
+.sass-cache/
+
+# Ruby / Bundler
+.bundle/
+vendor/bundle/
