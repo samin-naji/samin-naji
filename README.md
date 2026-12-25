@@ -1,1 +1,1 @@
-**[samin-naji.github.io](https://samin-naji.github.io/)**
+**[samin-naji.github.io](https://samin-naji.github.io/samin-naji/)**
