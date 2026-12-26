@@ -1,2 +1,2 @@
-// Add your posts here. See README.md for an example.
+// Add my posts here...
 window.BLOG_POSTS = [];
